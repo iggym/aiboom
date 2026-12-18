@@ -3,7 +3,7 @@
 ## Install
 
 ```bash
-pip install aibom            # core: JSON + Markdown + HTML
+pip install "aibom @ git+https://github.com/iggym/aiboom"            # core: JSON + Markdown + HTML
 pip install "aibom[pdf] @ git+https://github.com/iggym/aiboom"     # + PDF via WeasyPrint
 pip install "aibom[sign] @ git+https://github.com/iggym/aiboom"    # + sigstore-python for keyless signing
 pip install "aibom[all] @ git+https://github.com/iggym/aiboom"     # everything
