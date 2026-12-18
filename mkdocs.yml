@@ -2,9 +2,9 @@
 # `pip install mkdocs-material && mkdocs serve`
 site_name: aibom
 site_description: An audit-ready AI Bill of Materials from your repo, in one command.
-site_url: https://modelsurface.github.io/aibom/
-repo_url: https://github.com/modelsurface/aibom
-repo_name: modelsurface/aibom
+site_url: https://github.com/iggym/aiboom/tree/main/docs
+repo_url: https://github.com/iggym/aiboom
+repo_name: iggym/aiboom
 edit_uri: edit/main/docs/
 
 theme:
@@ -64,6 +64,4 @@ nav:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/modelsurface/aibom
-    - icon: fontawesome/brands/python
-      link: https://pypi.org/project/aibom/
+      link: https://github.com/iggym/aiboom

@@ -18,7 +18,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: modelsurface/aibom/.github/actions/aibom@v0.1.0
+      - uses: iggym/aiboom/.github/actions/aibom@v0.1.0
         with:
           strict: "true"       # fail on error-level review notes
           sign: "false"        # set true to publish the digest to sigstore

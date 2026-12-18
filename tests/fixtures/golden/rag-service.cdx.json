@@ -16,16 +16,16 @@
           "name": "aibom",
           "version": "0.1.0",
           "supplier": {
-            "name": "modelsurface"
+            "name": "Iggy Mwangi"
           },
           "externalReferences": [
             {
               "type": "vcs",
-              "url": "https://github.com/modelsurface/aibom"
+              "url": "https://github.com/iggym/aiboom"
             },
             {
               "type": "website",
-              "url": "https://modelsurface.github.io/aibom/"
+              "url": "https://github.com/iggym/aiboom/tree/main/docs"
             }
           ]
         }

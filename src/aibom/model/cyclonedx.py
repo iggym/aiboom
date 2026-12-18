@@ -390,10 +390,10 @@ def _tool_metadata() -> dict[str, Any]:
                 "bom-ref": f"tool:aibom@{__version__}",
                 "name": "aibom",
                 "version": __version__,
-                "supplier": {"name": "modelsurface"},
+                "supplier": {"name": "Iggy Mwangi"},
                 "externalReferences": [
-                    {"type": "vcs", "url": "https://github.com/modelsurface/aibom"},
-                    {"type": "website", "url": "https://modelsurface.github.io/aibom/"},
+                    {"type": "vcs", "url": "https://github.com/iggym/aiboom"},
+                    {"type": "website", "url": "https://github.com/iggym/aiboom/tree/main/docs"},
                 ],
             }
         ]

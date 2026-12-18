@@ -16,7 +16,7 @@ phone-home, no update check.
 ## Sign
 
 ```bash
-pip install "aibom[sign]"          # or: install cosign
+pip install "aibom[sign] @ git+https://github.com/iggym/aiboom"          # or: install cosign
 aibom attest aibom.cdx.json
 ```
 

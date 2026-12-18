@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please report suspected vulnerabilities privately via GitHub's
-[security advisories](https://github.com/modelsurface/aibom/security/advisories/new)
+[security advisories](https://github.com/iggym/aiboom/security/advisories/new)
 rather than a public issue. We aim to acknowledge within three working days.
 
 ## What aibom does with your data

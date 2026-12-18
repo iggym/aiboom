@@ -9,7 +9,7 @@ description = "Generate an audit-ready AI Bill of Materials (CycloneDX 1.6) from
 readme = "README.md"
 requires-python = ">=3.11"
 license = { text = "Apache-2.0" }
-authors = [{ name = "modelsurface" }]
+authors = [{ name = "Iggy Mwangi" }]
 keywords = [
   "aibom",
   "ai-bom",
@@ -59,11 +59,11 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/modelsurface/aibom"
-Repository = "https://github.com/modelsurface/aibom"
-Documentation = "https://modelsurface.github.io/aibom/"
-Changelog = "https://github.com/modelsurface/aibom/releases"
-Issues = "https://github.com/modelsurface/aibom/issues"
+Homepage = "https://github.com/iggym/aiboom"
+Repository = "https://github.com/iggym/aiboom"
+Documentation = "https://github.com/iggym/aiboom/tree/main/docs"
+Changelog = "https://github.com/iggym/aiboom/releases"
+Issues = "https://github.com/iggym/aiboom/issues"
 
 [project.scripts]
 aibom = "aibom.cli:main"

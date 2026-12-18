@@ -2,8 +2,8 @@ name: "aibom — generate, validate, render"
 description: >-
   Generate a CycloneDX 1.6 AI Bill of Materials from your repository, validate
   it, optionally render Markdown/HTML, sign it with sigstore, and comment a diff
-  against the base branch. See https://github.com/modelsurface/aibom.
-author: "modelsurface"
+  against the base branch. See https://github.com/iggym/aiboom.
+author: "Iggy Mwangi"
 
 branding:
   icon: "package"

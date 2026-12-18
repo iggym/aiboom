@@ -56,5 +56,5 @@ The first release. Everything below is new.
 - SPDX 3.0 AI/Dataset profile export, AI advisories, policy-as-code and
   org-level roll-up are on the post-0.1 backlog.
 
-[Unreleased]: https://github.com/modelsurface/aibom/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/modelsurface/aibom/releases/tag/v0.1.0
+[Unreleased]: https://github.com/iggym/aiboom/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/iggym/aiboom/releases/tag/v0.1.0

@@ -8,8 +8,6 @@
 
 **Models · prompts · tools with blast-radius · MCP servers · datasets — as a signed, diffable CycloneDX 1.6 document.**
 
-[![CI](https://github.com/modelsurface/aibom/actions/workflows/ci.yml/badge.svg)](https://github.com/modelsurface/aibom/actions/workflows/ci.yml)
-[![PyPI](https://img.shields.io/pypi/v/aibom?color=7c3aed&label=pypi)](https://pypi.org/project/aibom/)
 [![Python](https://img.shields.io/badge/python-3.11%20%7C%203.12%20%7C%203.13-3776ab?logo=python&logoColor=white)](https://www.python.org/)
 [![CycloneDX 1.6](https://img.shields.io/badge/CycloneDX-1.6-6d28d9)](https://cyclonedx.org/)
 [![License: Apache 2.0](https://img.shields.io/badge/license-Apache--2.0-16a34a)](LICENSE)
@@ -49,7 +47,7 @@ the same pipeline.
 ## ⚡ Quickstart
 
 ```bash
-pip install aibom
+pip install "aibom @ git+https://github.com/iggym/aiboom"
 aibom generate . --markdown AIBOM.md --html AIBOM.html
 ```
 
@@ -223,7 +221,7 @@ $ aibom verify aibom.cdx.json --identity "$GITHUB_WORKFLOW_REF"
 **GitHub Action**
 
 ```yaml
-- uses: modelsurface/aibom/.github/actions/aibom@v0.1.0
+- uses: iggym/aiboom/.github/actions/aibom@v0.1.0
   with:
     strict: "true"   # fail on high-risk tools without human oversight
 ```
@@ -341,7 +339,7 @@ See **[CONTRIBUTING.md](CONTRIBUTING.md)** and
 **Standards first.** CycloneDX 1.6 · ML-BOM · sigstore
 **Everything inferable is inferred; everything else is declared once.**
 
-Apache-2.0 · built by [modelsurface](https://github.com/modelsurface)
+Apache-2.0 · built by [Iggy Mwangi](https://github.com/iggym)
 
 <sub>If `aibom` caught something in your repo you didn't know was there, ⭐ the repo and tell us about it.</sub>
 

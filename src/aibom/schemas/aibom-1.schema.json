@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://modelsurface.github.io/aibom/schema/aibom-1.schema.json",
+  "$id": "https://github.com/iggym/aiboom/tree/main/docsschema/aibom-1.schema.json",
   "title": "aibom.yaml",
   "description": "Declarations that cannot be inferred from source: system facts, per-model facts, tool risk overrides, datasets, retrieval sources and third-party AI services.",
   "type": "object",

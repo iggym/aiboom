@@ -4,9 +4,9 @@
 
 ```bash
 pip install aibom            # core: JSON + Markdown + HTML
-pip install "aibom[pdf]"     # + PDF via WeasyPrint
-pip install "aibom[sign]"    # + sigstore-python for keyless signing
-pip install "aibom[all]"     # everything
+pip install "aibom[pdf] @ git+https://github.com/iggym/aiboom"     # + PDF via WeasyPrint
+pip install "aibom[sign] @ git+https://github.com/iggym/aiboom"    # + sigstore-python for keyless signing
+pip install "aibom[all] @ git+https://github.com/iggym/aiboom"     # everything
 ```
 
 Requires Python ≥ 3.11.
@@ -89,7 +89,7 @@ is never automatic — see [signing.md](signing.md).
 ## 6. Wire it into CI
 
 ```yaml
-- uses: modelsurface/aibom/.github/actions/aibom@v0.1.0
+- uses: iggym/aiboom/.github/actions/aibom@v0.1.0
   with:
     strict: "true"
 ```

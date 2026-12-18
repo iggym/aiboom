@@ -28,7 +28,7 @@ MANIFEST_FILENAMES = ("aibom.yaml", "aibom.yml", ".aibom.yaml")
 EXAMPLE_MANIFEST = """\
 # aibom.yaml — declarations that cannot be inferred from source.
 # Everything inferable is inferred; everything else is declared here once.
-# Reference: https://github.com/modelsurface/aibom/blob/main/docs/manifest.md
+# Reference: https://github.com/iggym/aiboom/blob/main/docs/manifest.md
 schema: 1
 
 system:
